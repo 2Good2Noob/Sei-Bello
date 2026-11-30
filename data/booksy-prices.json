@@ -1,6 +1,6 @@
 {
   "source": "https://booksy.com/pl-pl/214823_sei-bello-studio-pielegnacji-wlosow_fryzjer_10172_zator",
-  "updated_at": "2026-11-29T14:16:24.447213+00:00",
+  "updated_at": "2026-11-30T16:57:16.633685+00:00",
   "categories": [
     {
       "name": "Popularne usługi",
@@ -15,16 +15,16 @@
           "variants": [
             {
               "name": "Dla włosów sięgających poniżej ramion.",
-              "price": "80,00 zł",
-              "duration": "1g"
-            },
-            {
-              "name": "Strzyżenie damskie - włosy średnie/długie",
               "price": "70,00 zł",
               "duration": "1g"
             },
             {
               "name": "Strzyżenie damskie - włosy krótkie(do lini uszu)",
+              "price": "80,00 zł",
+              "duration": "1g"
+            },
+            {
+              "name": "Strzyżenie damskie - włosy średnie/długie",
               "price": "100,00 zł",
               "duration": "1g 30min"
             }
@@ -40,27 +40,27 @@
             },
             {
               "name": "Koloryzacja włosów - podwójne nakładanie farby",
-              "price": "230,00 zł",
-              "duration": "2g"
-            },
-            {
-              "name": "Włosy długie",
-              "price": "250,00 zł+",
-              "duration": "2g"
-            },
-            {
-              "name": "Włosy długie gęste",
-              "price": "250,00 zł",
-              "duration": "2g"
-            },
-            {
-              "name": "Koloryzacja włosów - podwójne nakładanie farby włosy gęste",
               "price": "210,00 zł",
               "duration": "2g"
             },
             {
               "name": "Włosy średnie - do ramion",
+              "price": "230,00 zł",
+              "duration": "2g"
+            },
+            {
+              "name": "Włosy długie",
+              "price": "250,00 zł",
+              "duration": "2g"
+            },
+            {
+              "name": "Koloryzacja włosów - podwójne nakładanie farby włosy gęste",
               "price": "185,00 zł",
+              "duration": "2g"
+            },
+            {
+              "name": "Włosy krótkie-do lini uszu",
+              "price": "250,00 zł+",
               "duration": "2g"
             }
           ]
@@ -100,16 +100,16 @@
           "variants": [
             {
               "name": "Dla włosów sięgających poniżej ramion.",
-              "price": "80,00 zł",
-              "duration": "1g"
-            },
-            {
-              "name": "Strzyżenie damskie - włosy średnie/długie",
               "price": "70,00 zł",
               "duration": "1g"
             },
             {
               "name": "Strzyżenie damskie - włosy krótkie(do lini uszu)",
+              "price": "80,00 zł",
+              "duration": "1g"
+            },
+            {
+              "name": "Strzyżenie damskie - włosy średnie/długie",
               "price": "100,00 zł",
               "duration": "1g 30min"
             },
@@ -160,27 +160,27 @@
             },
             {
               "name": "Koloryzacja włosów - podwójne nakładanie farby",
-              "price": "230,00 zł",
-              "duration": "2g"
-            },
-            {
-              "name": "Włosy długie",
-              "price": "250,00 zł+",
-              "duration": "2g"
-            },
-            {
-              "name": "Włosy długie gęste",
-              "price": "250,00 zł",
-              "duration": "2g"
-            },
-            {
-              "name": "Koloryzacja włosów - podwójne nakładanie farby włosy gęste",
               "price": "210,00 zł",
               "duration": "2g"
             },
             {
               "name": "Włosy średnie - do ramion",
+              "price": "230,00 zł",
+              "duration": "2g"
+            },
+            {
+              "name": "Włosy długie",
+              "price": "250,00 zł",
+              "duration": "2g"
+            },
+            {
+              "name": "Koloryzacja włosów - podwójne nakładanie farby włosy gęste",
               "price": "185,00 zł",
+              "duration": "2g"
+            },
+            {
+              "name": "Włosy krótkie-do lini uszu",
+              "price": "250,00 zł+",
               "duration": "2g"
             },
             {
@@ -217,12 +217,12 @@
         },
         {
           "name": "Chelatowanie włosów + rekonstrukcja włosów + repigmentacja + farbowanie docelowe",
-          "price": "280,00 zł+",
+          "price": "300,00 zł",
           "duration": "2g"
         },
         {
-          "name": "Włosy średnie do ramion",
-          "price": "300,00 zł",
+          "name": "Włosy długie/gęste",
+          "price": "280,00 zł+",
           "duration": "2g"
         },
         {
@@ -262,16 +262,6 @@
         },
         {
           "name": "Cena zaczyna się OD",
-          "price": "420,00 zł+",
-          "duration": "4g"
-        },
-        {
-          "name": "Refleksy włosy średnie (gęste)",
-          "price": "450,00 zł+",
-          "duration": "4g"
-        },
-        {
-          "name": "Włosy długie/gęste",
           "price": "390,00 zł+",
           "duration": "4g"
         },
@@ -281,20 +271,30 @@
           "duration": "4g"
         },
         {
+          "name": "Włosy długie",
+          "price": "420,00 zł+",
+          "duration": "4g"
+        },
+        {
+          "name": "Refleksy włosy średnie (gęste)",
+          "price": "450,00 zł+",
+          "duration": "4g"
+        },
+        {
           "name": "Dekoloryzacja włosów",
           "variants": [
             {
               "name": "Rozjaśnianie całych włosów+farbowanie+ochrona OLAPLEX+strzyżenie/stylizacja",
-              "price": "420,00 zł+",
-              "duration": "4g"
-            },
-            {
-              "name": "Włosy średnie",
               "price": "450,00 zł+",
               "duration": "4g"
             },
             {
               "name": "Włosy długie",
+              "price": "420,00 zł+",
+              "duration": "4g"
+            },
+            {
+              "name": "Włosy średnie",
               "price": "500,00 zł+",
               "duration": "5g"
             },
@@ -360,12 +360,12 @@
           "variants": [
             {
               "name": "To idealna terapia dla włosów osłabionych, po koloryzacji i rozjaśnianiu – dla wszystkich, którzy chcą realnej regeneracji, a nie tylko chwilowego efektu.",
-              "price": "250,00 zł+",
+              "price": "280,00 zł",
               "duration": "2g"
             },
             {
-              "name": "Włosy średnie (do ramion)",
-              "price": "280,00 zł",
+              "name": "Włosy długie",
+              "price": "250,00 zł+",
               "duration": "2g"
             },
             {
