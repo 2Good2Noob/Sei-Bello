@@ -1,6 +1,6 @@
 {
   "source": "https://booksy.com/pl-pl/214823_sei-bello-studio-pielegnacji-wlosow_fryzjer_10172_zator",
-  "updated_at": "2026-12-07T17:02:44.476854+00:00",
+  "updated_at": "2026-12-08T16:45:16.226885+00:00",
   "categories": [
     {
       "name": "Popularne usługi",
@@ -15,53 +15,23 @@
           "variants": [
             {
               "name": "Dla włosów sięgających poniżej ramion.",
-              "price": "80,00 zł",
-              "duration": "1g"
-            },
-            {
-              "name": "Strzyżenie damskie - włosy średnie/długie",
               "price": "70,00 zł",
               "duration": "1g"
             },
             {
               "name": "Strzyżenie damskie - włosy krótkie(do lini uszu)",
+              "price": "80,00 zł",
+              "duration": "1g"
+            },
+            {
+              "name": "Strzyżenie damskie - włosy średnie/długie",
               "price": "100,00 zł",
               "duration": "1g 30min"
-            }
-          ]
-        },
-        {
-          "name": "Koloryzacja włosów",
-          "variants": [
-            {
-              "name": "Koloryzacja + strzyżenie + stylizacja końcowa . W cenę i czas wchodzi strzyżenie, nie trzeba zaznaczać dwóch usług",
-              "price": "220,00 zł+",
-              "duration": "2g"
             },
             {
-              "name": "Koloryzacja włosów - podwójne nakładanie farby",
-              "price": "250,00 zł+",
-              "duration": "2g"
-            },
-            {
-              "name": "Włosy długie gęste",
-              "price": "210,00 zł",
-              "duration": "2g"
-            },
-            {
-              "name": "Włosy średnie - do ramion",
-              "price": "230,00 zł",
-              "duration": "2g"
-            },
-            {
-              "name": "Włosy długie",
-              "price": "250,00 zł",
-              "duration": "2g"
-            },
-            {
-              "name": "Koloryzacja włosów - podwójne nakładanie farby włosy gęste",
-              "price": "185,00 zł",
-              "duration": "2g"
+              "name": "Mycie + strzyżenie męskie + stylizacja końcowa",
+              "price": "65,00 zł",
+              "duration": "1g"
             }
           ]
         }
@@ -100,16 +70,16 @@
           "variants": [
             {
               "name": "Dla włosów sięgających poniżej ramion.",
-              "price": "80,00 zł",
-              "duration": "1g"
-            },
-            {
-              "name": "Strzyżenie damskie - włosy średnie/długie",
               "price": "70,00 zł",
               "duration": "1g"
             },
             {
               "name": "Strzyżenie damskie - włosy krótkie(do lini uszu)",
+              "price": "80,00 zł",
+              "duration": "1g"
+            },
+            {
+              "name": "Strzyżenie damskie - włosy średnie/długie",
               "price": "100,00 zł",
               "duration": "1g 30min"
             },
@@ -155,16 +125,6 @@
           "variants": [
             {
               "name": "Koloryzacja + strzyżenie + stylizacja końcowa . W cenę i czas wchodzi strzyżenie, nie trzeba zaznaczać dwóch usług",
-              "price": "220,00 zł+",
-              "duration": "2g"
-            },
-            {
-              "name": "Koloryzacja włosów - podwójne nakładanie farby",
-              "price": "250,00 zł+",
-              "duration": "2g"
-            },
-            {
-              "name": "Włosy długie gęste",
               "price": "210,00 zł",
               "duration": "2g"
             },
@@ -180,6 +140,16 @@
             },
             {
               "name": "Koloryzacja włosów - podwójne nakładanie farby włosy gęste",
+              "price": "220,00 zł+",
+              "duration": "2g"
+            },
+            {
+              "name": "Koloryzacja włosów - podwójne nakładanie farby",
+              "price": "250,00 zł+",
+              "duration": "2g"
+            },
+            {
+              "name": "Włosy długie gęste",
               "price": "185,00 zł",
               "duration": "2g"
             },
@@ -205,12 +175,12 @@
             },
             {
               "name": "Włosy średnie do ramion",
-              "price": "700,00 zł+",
+              "price": "600,00 zł+",
               "duration": "5g 30min"
             },
             {
-              "name": "Włosy długie bardzo gęste",
-              "price": "600,00 zł+",
+              "name": "Włosy długie",
+              "price": "700,00 zł+",
               "duration": "5g 30min"
             }
           ]
@@ -285,31 +255,31 @@
           "variants": [
             {
               "name": "Rozjaśnianie całych włosów+farbowanie+ochrona OLAPLEX+strzyżenie/stylizacja",
-              "price": "450,00 zł+",
-              "duration": "4g"
-            },
-            {
-              "name": "Włosy długie",
               "price": "420,00 zł+",
               "duration": "4g"
             },
             {
               "name": "Włosy średnie",
+              "price": "450,00 zł+",
+              "duration": "4g"
+            },
+            {
+              "name": "Włosy długie",
               "price": "500,00 zł+",
               "duration": "5g"
             },
             {
               "name": "Rozjaśnianie włosów+farbowanie+ochrona OLAPLEX+strzyżenie/stylizacja",
-              "price": "420,00 zł+",
-              "duration": "4g"
-            },
-            {
-              "name": "Włosy średnie",
               "price": "450,00 zł+",
               "duration": "4g"
             },
             {
               "name": "Włosy długie",
+              "price": "420,00 zł+",
+              "duration": "4g"
+            },
+            {
+              "name": "Włosy średnie",
               "price": "480,00 zł+",
               "duration": "4g 30min"
             }
@@ -345,12 +315,12 @@
           "variants": [
             {
               "name": "Regeneracja botox to profesjonalny zabieg którego zadaniem jest intensywna odbudowa struktury każdego włosa, a także poprawa kondycji oraz dogłębna regeneracja. Polega on na wtłoczeniu w pasma składników odżywczych, które uzupełniają ubytki oraz uszkodzenia.",
-              "price": "180,00 zł",
+              "price": "200,00 zł",
               "duration": "1g 30min"
             },
             {
-              "name": "Włosy średnie",
-              "price": "200,00 zł",
+              "name": "Włosy długie",
+              "price": "180,00 zł",
               "duration": "1g 30min"
             }
           ]
@@ -370,12 +340,12 @@
             },
             {
               "name": "Po koloryzacji włosów silna regeneracja włosów -PRO REPAIR COMBO profesjonalny zabieg odbudowujący włókno włosa od wewnątrz. Dzięki keratynie i kompleksowi aminokwasów uzupełnia ubytki w strukturze, wzmacnia włosy i przywraca im elastyczność oraz zdrowy połysk.",
-              "price": "180,00 zł",
+              "price": "210,00 zł",
               "duration": "1g"
             },
             {
-              "name": "Włosy średnie",
-              "price": "210,00 zł",
+              "name": "Włosy długie",
+              "price": "180,00 zł",
               "duration": "1g"
             }
           ]
