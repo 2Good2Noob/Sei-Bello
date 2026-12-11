@@ -1,6 +1,6 @@
 {
   "source": "https://booksy.com/pl-pl/214823_sei-bello-studio-pielegnacji-wlosow_fryzjer_10172_zator",
-  "updated_at": "2026-12-10T20:54:39.586037+00:00",
+  "updated_at": "2026-12-11T21:59:21.706716+00:00",
   "categories": [
     {
       "name": "Popularne usługi",
@@ -125,26 +125,26 @@
           "variants": [
             {
               "name": "Koloryzacja + strzyżenie + stylizacja końcowa . W cenę i czas wchodzi strzyżenie, nie trzeba zaznaczać dwóch usług",
-              "price": "220,00 zł+",
-              "duration": "2g"
-            },
-            {
-              "name": "Koloryzacja włosów - podwójne nakładanie farby",
-              "price": "185,00 zł",
-              "duration": "2g"
-            },
-            {
-              "name": "Włosy krótkie-do lini uszu",
               "price": "230,00 zł",
               "duration": "2g"
             },
             {
               "name": "Włosy długie",
+              "price": "185,00 zł",
+              "duration": "2g"
+            },
+            {
+              "name": "Włosy krótkie-do lini uszu",
               "price": "250,00 zł",
               "duration": "2g"
             },
             {
               "name": "Koloryzacja włosów - podwójne nakładanie farby włosy gęste",
+              "price": "220,00 zł+",
+              "duration": "2g"
+            },
+            {
+              "name": "Koloryzacja włosów - podwójne nakładanie farby",
               "price": "250,00 zł+",
               "duration": "2g"
             },
@@ -187,12 +187,12 @@
         },
         {
           "name": "Chelatowanie włosów + rekonstrukcja włosów + repigmentacja + farbowanie docelowe",
-          "price": "300,00 zł",
+          "price": "280,00 zł+",
           "duration": "2g"
         },
         {
-          "name": "Włosy długie/gęste",
-          "price": "280,00 zł+",
+          "name": "Włosy średnie do ramion",
+          "price": "300,00 zł",
           "duration": "2g"
         },
         {
@@ -232,6 +232,11 @@
         },
         {
           "name": "Cena zaczyna się OD",
+          "price": "450,00 zł+",
+          "duration": "4g"
+        },
+        {
+          "name": "Włosy długie/gęste",
           "price": "420,00 zł+",
           "duration": "4g"
         },
@@ -242,11 +247,6 @@
         },
         {
           "name": "Włosy średnie",
-          "price": "450,00 zł+",
-          "duration": "4g"
-        },
-        {
-          "name": "Włosy długie/gęste",
           "price": "420,00 zł+",
           "duration": "4g"
         },
@@ -255,16 +255,16 @@
           "variants": [
             {
               "name": "Rozjaśnianie całych włosów+farbowanie+ochrona OLAPLEX+strzyżenie/stylizacja",
-              "price": "450,00 zł+",
-              "duration": "4g"
-            },
-            {
-              "name": "Włosy długie",
               "price": "420,00 zł+",
               "duration": "4g"
             },
             {
               "name": "Włosy średnie",
+              "price": "450,00 zł+",
+              "duration": "4g"
+            },
+            {
+              "name": "Włosy długie",
               "price": "500,00 zł+",
               "duration": "5g"
             },
@@ -290,12 +290,12 @@
           "variants": [
             {
               "name": "Rozjaśnianie włosów metodą niteczkową+tonowanie+ochrona OLAPLEX+strzyżenie/stylizacja",
-              "price": "420,00 zł+",
+              "price": "450,00 zł",
               "duration": "4g"
             },
             {
-              "name": "Beleyage - włosy średnie",
-              "price": "450,00 zł",
+              "name": "Baleyage - włosy gęste",
+              "price": "420,00 zł+",
               "duration": "4g"
             },
             {
@@ -340,12 +340,12 @@
             },
             {
               "name": "Po koloryzacji włosów silna regeneracja włosów -PRO REPAIR COMBO profesjonalny zabieg odbudowujący włókno włosa od wewnątrz. Dzięki keratynie i kompleksowi aminokwasów uzupełnia ubytki w strukturze, wzmacnia włosy i przywraca im elastyczność oraz zdrowy połysk.",
-              "price": "180,00 zł",
+              "price": "210,00 zł",
               "duration": "1g"
             },
             {
-              "name": "Włosy średnie",
-              "price": "210,00 zł",
+              "name": "Włosy długie",
+              "price": "180,00 zł",
               "duration": "1g"
             }
           ]
