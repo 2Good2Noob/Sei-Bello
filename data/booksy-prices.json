@@ -1,6 +1,6 @@
 {
   "source": "https://booksy.com/pl-pl/214823_sei-bello-studio-pielegnacji-wlosow_fryzjer_10172_zator",
-  "updated_at": "2026-12-16T15:59:24.962506+00:00",
+  "updated_at": "2026-12-17T11:42:14.156852+00:00",
   "categories": [
     {
       "name": "Popularne usługi",
@@ -15,12 +15,12 @@
           "variants": [
             {
               "name": "Dla włosów sięgających poniżej ramion.",
-              "price": "70,00 zł",
+              "price": "80,00 zł",
               "duration": "1g"
             },
             {
               "name": "Strzyżenie damskie - włosy krótkie(do lini uszu)",
-              "price": "80,00 zł",
+              "price": "90,00 zł",
               "duration": "1g"
             },
             {
@@ -29,9 +29,14 @@
               "duration": "1g 30min"
             },
             {
-              "name": "Mycie + strzyżenie męskie + stylizacja końcowa",
-              "price": "65,00 zł",
-              "duration": "1g"
+              "name": "Strzyżenie damskie + cieniowanie - włosy długie",
+              "price": "100,00 zł",
+              "duration": "1g 30min"
+            },
+            {
+              "name": "Strzyżenie bez mycia włosów.",
+              "price": "50,00 zł+",
+              "duration": "30min"
             }
           ]
         }
@@ -46,19 +51,19 @@
           "duration": "30min"
         },
         {
-          "name": "Mycie + strzyżenie męskie + stylizacja końcowa",
-          "price": "65,00 zł",
-          "duration": "1g"
+          "name": "Strzyżenie męskie maszynką",
+          "price": "50,00 zł",
+          "duration": "30min"
         },
         {
-          "name": "Mycie + strzyzenie + stylizacja końcowa",
-          "price": "75,00 zł",
-          "duration": "1g"
+          "name": "Strzyżenie chłopięce do lat 10",
+          "price": "50,00 zł",
+          "duration": "30min"
         },
         {
-          "name": "Osiwienie dla mężczyzn - koloryzacja podkreśla naturalny kolor włosów bez sztucznych odcieni oraz odrostu. Efekt takiej koloryzacji utrzymuje się do 6 tygodni",
-          "price": "40,00 zł",
-          "duration": "15min"
+          "name": "Textured Crop",
+          "price": "70,00 zł",
+          "duration": "1g"
         }
       ]
     },
@@ -70,16 +75,21 @@
           "variants": [
             {
               "name": "Dla włosów sięgających poniżej ramion.",
-              "price": "70,00 zł",
-              "duration": "1g"
-            },
-            {
-              "name": "Strzyżenie damskie - włosy krótkie(do lini uszu)",
               "price": "80,00 zł",
               "duration": "1g"
             },
             {
+              "name": "Strzyżenie damskie - włosy krótkie(do lini uszu)",
+              "price": "90,00 zł",
+              "duration": "1g"
+            },
+            {
               "name": "Strzyżenie damskie - włosy średnie/długie",
+              "price": "100,00 zł",
+              "duration": "1g 30min"
+            },
+            {
+              "name": "Strzyżenie damskie + cieniowanie - włosy długie",
               "price": "100,00 zł",
               "duration": "1g 30min"
             },
@@ -100,12 +110,12 @@
             },
             {
               "name": "Mycie+modelowanie/prostowanie",
-              "price": "60,00 zł+",
+              "price": "70,00 zł+",
               "duration": "1g"
             },
             {
               "name": "Włosy krótkie",
-              "price": "70,00 zł+",
+              "price": "80,00 zł+",
               "duration": "1g"
             }
           ]
@@ -120,21 +130,6 @@
           "variants": [
             {
               "name": "Koloryzacja + strzyżenie + stylizacja końcowa . W cenę i czas wchodzi strzyżenie, nie trzeba zaznaczać dwóch usług",
-              "price": "230,00 zł",
-              "duration": "2g"
-            },
-            {
-              "name": "Włosy średnie - do ramion",
-              "price": "200,00 zł",
-              "duration": "2g"
-            },
-            {
-              "name": "Włosy krótkie-do lini uszu",
-              "price": "280,00 zł+",
-              "duration": "2g"
-            },
-            {
-              "name": "Włosy długie gęste",
               "price": "250,00 zł",
               "duration": "2g"
             },
@@ -145,7 +140,22 @@
             },
             {
               "name": "Koloryzacja włosów- farba rozjaśniająca + tonowanie (włosy gęste)",
+              "price": "230,00 zł",
+              "duration": "2g"
+            },
+            {
+              "name": "Włosy średnie - do ramion",
+              "price": "280,00 zł+",
+              "duration": "2g"
+            },
+            {
+              "name": "Włosy długie gęste",
               "price": "250,00 zł",
+              "duration": "2g"
+            },
+            {
+              "name": "Włosy długie",
+              "price": "200,00 zł",
               "duration": "2g"
             }
           ]
@@ -212,26 +222,26 @@
         },
         {
           "name": "Rozjaśnianie odrost - włosy krótkie",
-          "price": "390,00 zł+",
-          "duration": "4g"
-        },
-        {
-          "name": "Rozjaśnianie odrost-włosy średnie",
           "price": "460,00 zł+",
           "duration": "4g"
         },
         {
           "name": "Rozjaśnianie odrost- włosy gęste",
+          "price": "390,00 zł+",
+          "duration": "4g"
+        },
+        {
+          "name": "Rozjaśnianie odrost-włosy średnie",
           "price": "440,00 zł+",
           "duration": "4g"
         },
         {
           "name": "Jeśli nie wiecie, którą usługę wybrać podczas rezerwacji, prosimy o wcześniejszą konsultację z nami. Nieprawidłowo zaznaczona usługa może skutkować tym, że nie będziemy w stanie wykonać koloryzacji w pełnym zakresie i uzyskać oczekiwanego efektu.",
-          "price": "390,00 zł+",
+          "price": "450,00 zł+",
           "duration": "4g"
         },
         {
-          "name": "Włosy średnie",
+          "name": "Włosy długie/gęste",
           "price": "420,00 zł+",
           "duration": "4g"
         },
@@ -242,36 +252,36 @@
         },
         {
           "name": "Włosy długie",
-          "price": "450,00 zł+",
+          "price": "390,00 zł+",
           "duration": "4g"
         },
         {
           "name": "Jeśli nie wiecie, którą usługę wybrać podczas rezerwacji, prosimy o wcześniejszą konsultację z nami. Nieprawidłowo zaznaczona usługa może skutkować tym, że nie będziemy w stanie wykonać koloryzacji w pełnym zakresie i uzyskać oczekiwanego efektu.",
-          "price": "420,00 zł+",
-          "duration": "4g"
-        },
-        {
-          "name": "Włosy średnie",
           "price": "450,00 zł+",
           "duration": "4g"
         },
         {
           "name": "Włosy długie",
+          "price": "420,00 zł+",
+          "duration": "4g"
+        },
+        {
+          "name": "Włosy średnie",
           "price": "500,00 zł+",
           "duration": "5g"
         },
         {
           "name": "Rozjaśnianie włosów+farbowanie+ochrona OLAPLEX+strzyżenie/stylizacja",
-          "price": "450,00 zł+",
-          "duration": "4g"
-        },
-        {
-          "name": "Włosy długie",
           "price": "420,00 zł+",
           "duration": "4g"
         },
         {
           "name": "Włosy średnie",
+          "price": "450,00 zł+",
+          "duration": "4g"
+        },
+        {
+          "name": "Włosy długie",
           "price": "480,00 zł+",
           "duration": "4g 30min"
         },
@@ -305,12 +315,12 @@
           "variants": [
             {
               "name": "Regeneracja botox to profesjonalny zabieg którego zadaniem jest intensywna odbudowa struktury każdego włosa, a także poprawa kondycji oraz dogłębna regeneracja. Polega on na wtłoczeniu w pasma składników odżywczych, które uzupełniają ubytki oraz uszkodzenia.",
-              "price": "200,00 zł",
+              "price": "190,00 zł",
               "duration": "1g 30min"
             },
             {
-              "name": "Włosy długie",
-              "price": "180,00 zł",
+              "name": "Włosy średnie",
+              "price": "210,00 zł",
               "duration": "1g 30min"
             }
           ]
@@ -352,12 +362,12 @@
         },
         {
           "name": "Włosy średnie (do ramion)",
-          "price": "500,00 zł+",
+          "price": "600,00 zł+",
           "duration": "4g"
         },
         {
-          "name": "Włosy długie (poza ramiona)",
-          "price": "600,00 zł+",
+          "name": "Włosy długie/gęste",
+          "price": "500,00 zł+",
           "duration": "4g"
         }
       ]
