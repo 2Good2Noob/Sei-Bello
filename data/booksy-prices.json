@@ -1,6 +1,6 @@
 {
   "source": "https://booksy.com/pl-pl/214823_sei-bello-studio-pielegnacji-wlosow_fryzjer_10172_zator",
-  "updated_at": "2026-12-22T12:43:17.238942+00:00",
+  "updated_at": "2026-12-26T11:42:26.194954+00:00",
   "categories": [
     {
       "name": "Popularne usługi",
@@ -15,21 +15,21 @@
           "variants": [
             {
               "name": "Dla włosów sięgających poniżej ramion.",
-              "price": "80,00 zł",
-              "duration": "1g"
-            },
-            {
-              "name": "Strzyżenie damskie - włosy krótkie(do lini uszu)",
               "price": "90,00 zł",
               "duration": "1g"
             },
             {
               "name": "Strzyżenie damskie - włosy średnie/długie",
+              "price": "80,00 zł",
+              "duration": "1g"
+            },
+            {
+              "name": "Strzyżenie damskie - włosy krótkie(do lini uszu)",
               "price": "100,00 zł",
               "duration": "1g 30min"
             },
             {
-              "name": "Metamorfoza fryzury strzyżenie z średnich/długich na krótkie",
+              "name": "Strzyżenie damskie + cieniowanie - włosy długie",
               "price": "100,00 zł",
               "duration": "1g 30min"
             },
@@ -75,27 +75,27 @@
           "variants": [
             {
               "name": "Dla włosów sięgających poniżej ramion.",
-              "price": "80,00 zł",
-              "duration": "1g"
-            },
-            {
-              "name": "Strzyżenie damskie - włosy krótkie(do lini uszu)",
               "price": "90,00 zł",
               "duration": "1g"
             },
             {
               "name": "Strzyżenie damskie - włosy średnie/długie",
+              "price": "80,00 zł",
+              "duration": "1g"
+            },
+            {
+              "name": "Strzyżenie damskie - włosy krótkie(do lini uszu)",
               "price": "100,00 zł",
               "duration": "1g 30min"
             },
             {
-              "name": "Metamorfoza fryzury strzyżenie z średnich/długich na krótkie",
+              "name": "Strzyżenie damskie + cieniowanie - włosy długie",
               "price": "100,00 zł",
               "duration": "1g 30min"
             },
             {
               "name": "Włosy muszą być umyte tego samego dnia!",
-              "price": "50,00 zł",
+              "price": "60,00 zł",
               "duration": "30min"
             },
             {
@@ -110,12 +110,12 @@
             },
             {
               "name": "Mycie+modelowanie/prostowanie",
-              "price": "80,00 zł+",
+              "price": "70,00 zł+",
               "duration": "1g"
             },
             {
-              "name": "Włosy średnie/długie",
-              "price": "70,00 zł+",
+              "name": "Włosy krótkie",
+              "price": "80,00 zł+",
               "duration": "1g"
             }
           ]
@@ -127,38 +127,33 @@
       "items": [
         {
           "name": "Koloryzacja włosów",
-          "variants": [
-            {
-              "name": "Koloryzacja + strzyżenie + stylizacja końcowa . W cenę i czas wchodzi strzyżenie, nie trzeba zaznaczać dwóch usług",
-              "price": "250,00 zł",
-              "duration": "2g"
-            },
-            {
-              "name": "Koloryzacja - włosy długie",
-              "price": "200,00 zł",
-              "duration": "2g"
-            },
-            {
-              "name": "Koloryzacja - włosy krótkie",
-              "price": "230,00 zł",
-              "duration": "2g"
-            },
-            {
-              "name": "Koloryzacja - włosy średnie",
-              "price": "280,00 zł",
-              "duration": "2g"
-            },
-            {
-              "name": "Koloryzacja - włosy bardzo długie-gęste",
-              "price": "270,00 zł",
-              "duration": "2g"
-            },
-            {
-              "name": "Koloryzacja - farba rozjaśniająca + tonowanie - włosy długie",
-              "price": "250,00 zł",
-              "duration": "2g"
-            }
-          ]
+          "price": "230,00 zł+",
+          "duration": "2g"
+        },
+        {
+          "name": "Włosy średnie",
+          "price": "280,00 zł+",
+          "duration": "2g"
+        },
+        {
+          "name": "Włosy długie/bardzo gęste",
+          "price": "250,00 zł+",
+          "duration": "2g"
+        },
+        {
+          "name": "Włosy długie",
+          "price": "200,00 zł+",
+          "duration": "2g"
+        },
+        {
+          "name": "Ważne! Usługa przeznaczona jest dla włosów, które są w minimum 80% siwe. Taka ilość siwizny pozwala uzyskać czysty, jasny efekt i ograniczyć ryzyko pojawienia się niepożądanych żółtych tonów. Przy mniejszym procencie siwych włosów efekt może być cieplejszy.",
+          "price": "250,00 zł+",
+          "duration": "2g"
+        },
+        {
+          "name": "Włosy średnie",
+          "price": "270,00 zł+",
+          "duration": "2g"
         },
         {
           "name": "Jeśli nie wiecie, którą usługę wybrać podczas rezerwacji, prosimy o wcześniejszą konsultację z nami. Nieprawidłowo zaznaczona usługa może skutkować tym, że nie będziemy w stanie wykonać koloryzacji w pełnym zakresie i uzyskać oczekiwanego efektu.",
@@ -171,34 +166,14 @@
           "duration": "2g"
         },
         {
-          "name": "Jeśli nie wiecie, którą usługę wybrać podczas rezerwacji, prosimy o wcześniejszą konsultację z nami. Nieprawidłowo zaznaczona usługa może skutkować tym, że nie będziemy w stanie wykonać koloryzacji w pełnym zakresie i uzyskać oczekiwanego efektu.",
-          "price": "500,00 zł+",
-          "duration": "5g"
-        },
-        {
-          "name": "Włosy średnie do ramion",
-          "price": "600,00 zł+",
-          "duration": "5g 30min"
-        },
-        {
-          "name": "Włosy długie",
-          "price": "700,00 zł+",
-          "duration": "5g 30min"
-        },
-        {
           "name": "Chelatowanie włosów + rekonstrukcja włosów + repigmentacja + farbowanie docelowe",
-          "price": "280,00 zł+",
-          "duration": "2g"
-        },
-        {
-          "name": "Włosy średnie do ramion",
           "price": "300,00 zł",
           "duration": "2g"
         },
         {
-          "name": "Jeśli nie wiecie, którą usługę wybrać podczas rezerwacji, prosimy o wcześniejszą konsultację z nami. Nieprawidłowo zaznaczona usługa może skutkować tym, że nie będziemy w stanie wykonać koloryzacji w pełnym zakresie i uzyskać oczekiwanego efektu.",
-          "price": "650,00 zł",
-          "duration": "6g"
+          "name": "Włosy długie/gęste",
+          "price": "280,00 zł+",
+          "duration": "2g"
         },
         {
           "name": "Tonowanie włosów + strzyżenie damskie",
@@ -216,94 +191,89 @@
           "duration": "2g"
         },
         {
-          "name": "Jeśli nie wiecie, którą usługę wybrać podczas rezerwacji, prosimy o wcześniejszą konsultację z nami. Nieprawidłowo zaznaczona usługa może skutkować tym, że nie będziemy w stanie wykonać koloryzacji w pełnym zakresie i uzyskać oczekiwanego efektu.",
-          "price": "300,00 zł+",
-          "duration": "3g"
-        },
-        {
-          "name": "Rozjaśnianie odrost - włosy krótkie",
-          "price": "460,00 zł+",
+          "name": "Rozjaśnianie + tonowanie + regeneracja OLAPLEX + strzyżenie",
+          "price": "400,00 zł+",
           "duration": "4g"
         },
         {
-          "name": "Rozjaśnianie odrost- włosy gęste",
-          "price": "440,00 zł+",
+          "name": "Refleksy/sombre - włosy średnie",
+          "price": "430,00 zł+",
           "duration": "4g"
         },
         {
-          "name": "Rozjaśnianie odrost-włosy dlugie",
-          "price": "390,00 zł+",
-          "duration": "4g"
-        },
-        {
-          "name": "Jeśli nie wiecie, którą usługę wybrać podczas rezerwacji, prosimy o wcześniejszą konsultację z nami. Nieprawidłowo zaznaczona usługa może skutkować tym, że nie będziemy w stanie wykonać koloryzacji w pełnym zakresie i uzyskać oczekiwanego efektu.",
-          "price": "420,00 zł+",
-          "duration": "4g"
-        },
-        {
-          "name": "Refleksy włosy średnie (gęste)",
-          "price": "420,00 zł+",
-          "duration": "4g"
-        },
-        {
-          "name": "Włosy długie",
-          "price": "450,00 zł+",
-          "duration": "4g"
-        },
-        {
-          "name": "Włosy długie/gęste",
-          "price": "390,00 zł+",
-          "duration": "4g"
-        },
-        {
-          "name": "Jeśli nie wiecie, którą usługę wybrać podczas rezerwacji, prosimy o wcześniejszą konsultację z nami. Nieprawidłowo zaznaczona usługa może skutkować tym, że nie będziemy w stanie wykonać koloryzacji w pełnym zakresie i uzyskać oczekiwanego efektu.",
-          "price": "420,00 zł+",
-          "duration": "4g"
-        },
-        {
-          "name": "Włosy średnie",
-          "price": "450,00 zł+",
-          "duration": "4g"
-        },
-        {
-          "name": "Włosy długie",
-          "price": "500,00 zł+",
-          "duration": "5g"
-        },
-        {
-          "name": "Rozjaśnianie włosów+farbowanie+ochrona OLAPLEX+strzyżenie/stylizacja",
-          "price": "420,00 zł+",
-          "duration": "4g"
-        },
-        {
-          "name": "Włosy średnie",
-          "price": "450,00 zł+",
-          "duration": "4g"
-        },
-        {
-          "name": "Włosy długie",
+          "name": "Refleksy/sombre - włosy długie",
           "price": "480,00 zł+",
           "duration": "4g 30min"
         },
         {
+          "name": "Rozjaśnianie + farba pernamentna od nasady + tonowanie + pielęgnacja OLAPLEX + strzyżenie",
+          "price": "420,00 zł+",
+          "duration": "4g"
+        },
+        {
+          "name": "Refleksy/sombre + farba - włosy średnie",
+          "price": "450,00 zł+",
+          "duration": "4g"
+        },
+        {
           "name": "Baleyage",
-          "variants": [
-            {
-              "name": "Rozjaśnianie włosów metodą niteczkową+tonowanie+ochrona OLAPLEX+strzyżenie/stylizacja",
-              "price": "450,00 zł",
-              "duration": "4g"
-            },
-            {
-              "name": "Baleyage - włosy gęste",
-              "price": "420,00 zł+",
-              "duration": "4g"
-            },
-            {
-              "name": "Refleksy na koronie głowy refleksy również odpowiednio wybrane na czubku głowy i rozjaśniane.Jednak jest to rozjaśnianie w obrębie korony głowy oraz tonowanie całych włosów",
-              "price": "330,00 zł+",
-              "duration": "3g"
-            }
-          ]
+          "price": "420,00 zł+",
+          "duration": "4g"
+        },
+        {
+          "name": "Baleyage - włosy średnie",
+          "price": "450,00 zł+",
+          "duration": "4g"
+        },
+        {
+          "name": "Rozjaśnianie + tonowanie nasady + tonowanie włosów rozjaśnionych + pielęgnacja OLAPLEX + strzyżenie",
+          "price": "550,00 zł+",
+          "duration": "5g"
+        },
+        {
+          "name": "Babylights - włosy średnie",
+          "price": "600,00 zł+",
+          "duration": "5g 30min"
+        },
+        {
+          "name": "Pozwala rozjaśnić dotychczasowy kolor, usunąć niechciane odcienie lub przygotować włosy do uzyskania nowego koloru.",
+          "price": "450,00 zł+",
+          "duration": "4g"
+        },
+        {
+          "name": "Dekoloryzacja-włosy długie",
+          "price": "430,00 zł+",
+          "duration": "4g"
+        },
+        {
+          "name": "Dekoloryzacja - włosy średnie",
+          "price": "480,00 zł+",
+          "duration": "4g 30min"
+        },
+        {
+          "name": "Rozjaśnianie + farbowanie + pielęgnacja OLAPLEX + strzyżenie",
+          "price": "420,00 zł+",
+          "duration": "4g"
+        },
+        {
+          "name": "Rozjaśnianie odrost - włosy długie",
+          "price": "400,00 zł+",
+          "duration": "4g"
+        },
+        {
+          "name": "Celem jest uzyskanie możliwie jednolitego, estetycznego koloru i poprawa kondycji włosów. Efekt zależy od wyjściowego stanu i historii koloryzacji.",
+          "price": "590,00 zł+",
+          "duration": "5g"
+        },
+        {
+          "name": "Włosy średnie",
+          "price": "650,00 zł+",
+          "duration": "5g"
+        },
+        {
+          "name": "Włosy długie",
+          "price": "690,00 zł+",
+          "duration": "5g 30min"
         }
       ]
     },
@@ -340,12 +310,12 @@
             },
             {
               "name": "Po koloryzacji włosów silna regeneracja włosów -PRO REPAIR COMBO profesjonalny zabieg odbudowujący włókno włosa od wewnątrz. Dzięki keratynie i kompleksowi aminokwasów uzupełnia ubytki w strukturze, wzmacnia włosy i przywraca im elastyczność oraz zdrowy połysk.",
-              "price": "210,00 zł",
+              "price": "180,00 zł",
               "duration": "1g"
             },
             {
-              "name": "Włosy długie",
-              "price": "180,00 zł",
+              "name": "Włosy średnie",
+              "price": "210,00 zł",
               "duration": "1g"
             }
           ]
@@ -362,12 +332,12 @@
         },
         {
           "name": "Włosy średnie (do ramion)",
-          "price": "600,00 zł+",
+          "price": "500,00 zł+",
           "duration": "4g"
         },
         {
-          "name": "Włosy długie/gęste",
-          "price": "500,00 zł+",
+          "name": "Włosy długie (poza ramiona)",
+          "price": "600,00 zł+",
           "duration": "4g"
         }
       ]
