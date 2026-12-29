@@ -1,6 +1,6 @@
 {
   "source": "https://booksy.com/pl-pl/214823_sei-bello-studio-pielegnacji-wlosow_fryzjer_10172_zator",
-  "updated_at": "2026-12-28T14:21:10.828407+00:00",
+  "updated_at": "2026-12-29T13:33:53.817281+00:00",
   "categories": [
     {
       "name": "Popularne usługi",
@@ -110,12 +110,12 @@
             },
             {
               "name": "Mycie+modelowanie/prostowanie",
-              "price": "80,00 zł+",
+              "price": "70,00 zł+",
               "duration": "1g"
             },
             {
-              "name": "Włosy średnie/długie",
-              "price": "70,00 zł+",
+              "name": "Włosy krótkie",
+              "price": "80,00 zł+",
               "duration": "1g"
             }
           ]
@@ -127,6 +127,11 @@
       "items": [
         {
           "name": "Koloryzacja włosów",
+          "price": "250,00 zł+",
+          "duration": "2g"
+        },
+        {
+          "name": "Włosy długie",
           "price": "200,00 zł+",
           "duration": "2g"
         },
@@ -138,11 +143,6 @@
         {
           "name": "Włosy długie/bardzo gęste",
           "price": "230,00 zł+",
-          "duration": "2g"
-        },
-        {
-          "name": "Włosy średnie",
-          "price": "250,00 zł+",
           "duration": "2g"
         },
         {
@@ -167,12 +167,12 @@
         },
         {
           "name": "Chelatowanie włosów + rekonstrukcja włosów + repigmentacja + farbowanie docelowe",
-          "price": "280,00 zł+",
+          "price": "300,00 zł",
           "duration": "2g"
         },
         {
-          "name": "Włosy średnie do ramion",
-          "price": "300,00 zł",
+          "name": "Włosy długie/gęste",
+          "price": "280,00 zł+",
           "duration": "2g"
         },
         {
@@ -192,16 +192,16 @@
         },
         {
           "name": "Rozjaśnianie + tonowanie + regeneracja OLAPLEX + strzyżenie",
-          "price": "430,00 zł+",
-          "duration": "4g"
-        },
-        {
-          "name": "Refleksy/sombre - włosy długie",
           "price": "400,00 zł+",
           "duration": "4g"
         },
         {
           "name": "Refleksy/sombre - włosy średnie",
+          "price": "430,00 zł+",
+          "duration": "4g"
+        },
+        {
+          "name": "Refleksy/sombre - włosy długie",
           "price": "480,00 zł+",
           "duration": "4g 30min"
         },
@@ -217,12 +217,12 @@
         },
         {
           "name": "Baleyage",
-          "price": "450,00 zł+",
+          "price": "420,00 zł+",
           "duration": "4g"
         },
         {
-          "name": "Baleyage - włosy długie",
-          "price": "420,00 zł+",
+          "name": "Baleyage - włosy średnie",
+          "price": "450,00 zł+",
           "duration": "4g"
         },
         {
@@ -237,16 +237,16 @@
         },
         {
           "name": "Pozwala rozjaśnić dotychczasowy kolor, usunąć niechciane odcienie lub przygotować włosy do uzyskania nowego koloru.",
-          "price": "450,00 zł+",
-          "duration": "4g"
-        },
-        {
-          "name": "Dekoloryzacja-włosy długie",
           "price": "430,00 zł+",
           "duration": "4g"
         },
         {
           "name": "Dekoloryzacja - włosy średnie",
+          "price": "450,00 zł+",
+          "duration": "4g"
+        },
+        {
+          "name": "Dekoloryzacja-włosy długie",
           "price": "480,00 zł+",
           "duration": "4g 30min"
         },
@@ -262,16 +262,16 @@
         },
         {
           "name": "Celem jest uzyskanie możliwie jednolitego, estetycznego koloru i poprawa kondycji włosów. Efekt zależy od wyjściowego stanu i historii koloryzacji.",
-          "price": "590,00 zł+",
-          "duration": "5g"
-        },
-        {
-          "name": "Włosy średnie",
           "price": "650,00 zł+",
           "duration": "5g"
         },
         {
           "name": "Włosy długie",
+          "price": "590,00 zł+",
+          "duration": "5g"
+        },
+        {
+          "name": "Włosy średnie",
           "price": "690,00 zł+",
           "duration": "5g 30min"
         }
@@ -285,12 +285,12 @@
           "variants": [
             {
               "name": "Regeneracja botox to profesjonalny zabieg którego zadaniem jest intensywna odbudowa struktury każdego włosa, a także poprawa kondycji oraz dogłębna regeneracja. Polega on na wtłoczeniu w pasma składników odżywczych, które uzupełniają ubytki oraz uszkodzenia.",
-              "price": "210,00 zł",
+              "price": "190,00 zł",
               "duration": "1g 30min"
             },
             {
-              "name": "Włosy długie",
-              "price": "190,00 zł",
+              "name": "Włosy średnie",
+              "price": "210,00 zł",
               "duration": "1g 30min"
             }
           ]
@@ -300,22 +300,22 @@
           "variants": [
             {
               "name": "To idealna terapia dla włosów osłabionych, po koloryzacji i rozjaśnianiu – dla wszystkich, którzy chcą realnej regeneracji, a nie tylko chwilowego efektu.",
-              "price": "250,00 zł+",
-              "duration": "2g"
-            },
-            {
-              "name": "Włosy średnie (do ramion)",
               "price": "280,00 zł",
               "duration": "2g"
             },
             {
+              "name": "Włosy długie",
+              "price": "250,00 zł+",
+              "duration": "2g"
+            },
+            {
               "name": "Po koloryzacji włosów silna regeneracja włosów -PRO REPAIR COMBO profesjonalny zabieg odbudowujący włókno włosa od wewnątrz. Dzięki keratynie i kompleksowi aminokwasów uzupełnia ubytki w strukturze, wzmacnia włosy i przywraca im elastyczność oraz zdrowy połysk.",
-              "price": "180,00 zł",
+              "price": "210,00 zł",
               "duration": "1g"
             },
             {
-              "name": "Włosy średnie",
-              "price": "210,00 zł",
+              "name": "Włosy długie",
+              "price": "180,00 zł",
               "duration": "1g"
             }
           ]
