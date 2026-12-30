@@ -1,6 +1,6 @@
 {
   "source": "https://booksy.com/pl-pl/214823_sei-bello-studio-pielegnacji-wlosow_fryzjer_10172_zator",
-  "updated_at": "2026-12-29T13:33:53.817281+00:00",
+  "updated_at": "2026-12-30T12:52:07.215643+00:00",
   "categories": [
     {
       "name": "Popularne usługi",
@@ -110,12 +110,12 @@
             },
             {
               "name": "Mycie+modelowanie/prostowanie",
-              "price": "70,00 zł+",
+              "price": "80,00 zł+",
               "duration": "1g"
             },
             {
-              "name": "Włosy krótkie",
-              "price": "80,00 zł+",
+              "name": "Włosy średnie/długie",
+              "price": "70,00 zł+",
               "duration": "1g"
             }
           ]
@@ -127,21 +127,21 @@
       "items": [
         {
           "name": "Koloryzacja włosów",
-          "price": "250,00 zł+",
-          "duration": "2g"
-        },
-        {
-          "name": "Włosy długie",
-          "price": "200,00 zł+",
-          "duration": "2g"
-        },
-        {
-          "name": "Włosy krótkie",
           "price": "280,00 zł+",
           "duration": "2g"
         },
         {
           "name": "Włosy długie/bardzo gęste",
+          "price": "200,00 zł+",
+          "duration": "2g"
+        },
+        {
+          "name": "Włosy krótkie",
+          "price": "250,00 zł+",
+          "duration": "2g"
+        },
+        {
+          "name": "Włosy długie",
           "price": "230,00 zł+",
           "duration": "2g"
         },
@@ -167,12 +167,12 @@
         },
         {
           "name": "Chelatowanie włosów + rekonstrukcja włosów + repigmentacja + farbowanie docelowe",
-          "price": "300,00 zł",
+          "price": "280,00 zł+",
           "duration": "2g"
         },
         {
-          "name": "Włosy długie/gęste",
-          "price": "280,00 zł+",
+          "name": "Włosy średnie do ramion",
+          "price": "300,00 zł",
           "duration": "2g"
         },
         {
@@ -300,12 +300,12 @@
           "variants": [
             {
               "name": "To idealna terapia dla włosów osłabionych, po koloryzacji i rozjaśnianiu – dla wszystkich, którzy chcą realnej regeneracji, a nie tylko chwilowego efektu.",
-              "price": "280,00 zł",
+              "price": "250,00 zł+",
               "duration": "2g"
             },
             {
-              "name": "Włosy długie",
-              "price": "250,00 zł+",
+              "name": "Włosy średnie (do ramion)",
+              "price": "280,00 zł",
               "duration": "2g"
             },
             {
@@ -332,12 +332,12 @@
         },
         {
           "name": "Włosy średnie (do ramion)",
-          "price": "500,00 zł+",
+          "price": "600,00 zł+",
           "duration": "4g"
         },
         {
-          "name": "Włosy długie (poza ramiona)",
-          "price": "600,00 zł+",
+          "name": "Włosy długie/gęste",
+          "price": "500,00 zł+",
           "duration": "4g"
         }
       ]
