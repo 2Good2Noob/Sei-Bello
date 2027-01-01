@@ -1,6 +1,6 @@
 {
   "source": "https://booksy.com/pl-pl/214823_sei-bello-studio-pielegnacji-wlosow_fryzjer_10172_zator",
-  "updated_at": "2026-12-30T12:52:07.215643+00:00",
+  "updated_at": "2027-01-01T13:41:27.056073+00:00",
   "categories": [
     {
       "name": "Popularne usługi",
@@ -15,21 +15,21 @@
           "variants": [
             {
               "name": "Dla włosów sięgających poniżej ramion.",
-              "price": "80,00 zł",
-              "duration": "1g"
-            },
-            {
-              "name": "Strzyżenie damskie - włosy krótkie(do lini uszu)",
               "price": "90,00 zł",
               "duration": "1g"
             },
             {
               "name": "Strzyżenie damskie - włosy średnie/długie",
+              "price": "80,00 zł",
+              "duration": "1g"
+            },
+            {
+              "name": "Strzyżenie damskie - włosy krótkie(do lini uszu)",
               "price": "100,00 zł",
               "duration": "1g 30min"
             },
             {
-              "name": "Metamorfoza fryzury strzyżenie z średnich/długich na krótkie",
+              "name": "Strzyżenie damskie + cieniowanie - włosy długie/gęste",
               "price": "100,00 zł",
               "duration": "1g 30min"
             },
@@ -75,21 +75,21 @@
           "variants": [
             {
               "name": "Dla włosów sięgających poniżej ramion.",
-              "price": "80,00 zł",
-              "duration": "1g"
-            },
-            {
-              "name": "Strzyżenie damskie - włosy krótkie(do lini uszu)",
               "price": "90,00 zł",
               "duration": "1g"
             },
             {
               "name": "Strzyżenie damskie - włosy średnie/długie",
+              "price": "80,00 zł",
+              "duration": "1g"
+            },
+            {
+              "name": "Strzyżenie damskie - włosy krótkie(do lini uszu)",
               "price": "100,00 zł",
               "duration": "1g 30min"
             },
             {
-              "name": "Metamorfoza fryzury strzyżenie z średnich/długich na krótkie",
+              "name": "Strzyżenie damskie + cieniowanie - włosy długie/gęste",
               "price": "100,00 zł",
               "duration": "1g 30min"
             },
@@ -127,22 +127,22 @@
       "items": [
         {
           "name": "Koloryzacja włosów",
+          "price": "230,00 zł+",
+          "duration": "2g"
+        },
+        {
+          "name": "Włosy średnie",
           "price": "280,00 zł+",
           "duration": "2g"
         },
         {
           "name": "Włosy długie/bardzo gęste",
-          "price": "200,00 zł+",
-          "duration": "2g"
-        },
-        {
-          "name": "Włosy krótkie",
           "price": "250,00 zł+",
           "duration": "2g"
         },
         {
           "name": "Włosy długie",
-          "price": "230,00 zł+",
+          "price": "200,00 zł+",
           "duration": "2g"
         },
         {
@@ -217,12 +217,12 @@
         },
         {
           "name": "Baleyage",
-          "price": "420,00 zł+",
+          "price": "450,00 zł+",
           "duration": "4g"
         },
         {
-          "name": "Baleyage - włosy średnie",
-          "price": "450,00 zł+",
+          "name": "Baleyage - włosy długie",
+          "price": "420,00 zł+",
           "duration": "4g"
         },
         {
@@ -262,16 +262,16 @@
         },
         {
           "name": "Celem jest uzyskanie możliwie jednolitego, estetycznego koloru i poprawa kondycji włosów. Efekt zależy od wyjściowego stanu i historii koloryzacji.",
-          "price": "650,00 zł+",
-          "duration": "5g"
-        },
-        {
-          "name": "Włosy długie",
           "price": "590,00 zł+",
           "duration": "5g"
         },
         {
           "name": "Włosy średnie",
+          "price": "650,00 zł+",
+          "duration": "5g"
+        },
+        {
+          "name": "Włosy długie",
           "price": "690,00 zł+",
           "duration": "5g 30min"
         }
@@ -300,12 +300,12 @@
           "variants": [
             {
               "name": "To idealna terapia dla włosów osłabionych, po koloryzacji i rozjaśnianiu – dla wszystkich, którzy chcą realnej regeneracji, a nie tylko chwilowego efektu.",
-              "price": "250,00 zł+",
+              "price": "280,00 zł",
               "duration": "2g"
             },
             {
-              "name": "Włosy średnie (do ramion)",
-              "price": "280,00 zł",
+              "name": "Włosy długie",
+              "price": "250,00 zł+",
               "duration": "2g"
             },
             {
